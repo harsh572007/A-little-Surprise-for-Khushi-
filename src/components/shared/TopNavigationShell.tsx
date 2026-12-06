@@ -79,7 +79,7 @@ export function TopNavigationShell() {
                 bgmStatus === 'playing'
                   ? 'Pause background music'
                   : bgmStatus === 'paused_for_voice'
-                    ? 'Background music paused for voice note'
+                    ? 'Background music paused for media'
                     : 'Play background music'
               }
               aria-label="Toggle background music"
@@ -97,7 +97,7 @@ export function TopNavigationShell() {
               <Music2 className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">
                 {activeVoiceId && voiceIsPlaying
-                  ? 'Voice On'
+                  ? 'Audio'
                   : bgmEnabled && bgmStatus === 'playing'
                     ? 'Music'
                     : 'Play Music'}

@@ -55,13 +55,14 @@ export interface ExperienceProgress {
   milestones: MilestonesState;
 }
 
-const STORAGE_KEY = 'khushi_birthday_v1';
+const STORAGE_KEY = 'khushi_birthday_v2';
+const LEGACY_STORAGE_KEY = 'khushi_birthday_v1';
 
 export const CHAPTER_META = [
   { page: 1, title: 'Gift & Ribboned Threshold', shortTitle: 'Entrance' },
   { page: 2, title: 'Cake, Wishes & High-Five', shortTitle: 'Celebration' },
   { page: 3, title: 'Appreciation & Respect', shortTitle: 'Appreciation' },
-  { page: 4, title: 'Letters & Voice Notes', shortTitle: 'Letters' },
+  { page: 4, title: 'Letters & Keepsake Notes', shortTitle: 'Letters' },
   { page: 5, title: 'Starlight Gift Room', shortTitle: 'Gift Room' },
   { page: 6, title: 'Giant Teddy Gift Box', shortTitle: 'Teddy Gift' },
   { page: 7, title: 'Promises & Keep-Promise', shortTitle: 'Promises' },
@@ -135,6 +136,7 @@ function loadSavedProgress(): ExperienceProgress {
   }
 
   try {
+    window.localStorage.removeItem(LEGACY_STORAGE_KEY);
     const raw = window.localStorage.getItem(STORAGE_KEY);
     if (!raw) return createInitialProgress();
     const parsed = JSON.parse(raw) as Partial<ExperienceProgress> | null;

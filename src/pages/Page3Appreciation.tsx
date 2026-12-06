@@ -136,27 +136,35 @@ export function Page3Appreciation() {
                   className="relative h-full w-full preserve-3d"
                 >
                   <div className="absolute inset-0 flex flex-col items-center justify-center rounded-3xl border border-[#E7D8C9] bg-gradient-to-br from-[#FFFDF9] to-[#F5EAE0] p-6 text-center shadow-[0_10px_24px_rgba(92,62,42,0.08)] transition-shadow group-hover:shadow-lg backface-hidden">
-                    <div className="mb-3 flex h-13 w-13 items-center justify-center rounded-full bg-[#F2DFD3] text-[#9F684D] shadow-inner transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">
+                    <div className="mb-3 flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-[#F2DFD3] text-[#9F684D] shadow-inner transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">
                       <Flower2 className="h-6 w-6" />
                     </div>
-                    <h3 className="font-display text-lg font-semibold text-[#3D2C23]">
+                    <h3
+                      className={`font-display font-semibold text-[#3D2C23] ${
+                        item.title.length > 60 ? 'text-sm sm:text-base leading-snug' : 'text-lg'
+                      }`}
+                    >
                       {item.title}
                     </h3>
-                    <span className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-[#9A715B]">
+                    <span className="mt-2 inline-flex shrink-0 items-center gap-1 text-xs font-medium text-[#9A715B]">
                       <RotateCw className="h-3 w-3" />
                       <span>Tap to flip pressed-flower card 🌸</span>
                     </span>
                   </div>
 
-                  <div className="absolute inset-0 flex flex-col justify-between rounded-3xl border border-[#DEC9B5] bg-white p-6 shadow-md backface-hidden rotate-y-180">
-                    <div className="flex items-center justify-between">
-                      <h3 className="font-display text-lg font-semibold text-[#3D2C23]">
+                  <div className="absolute inset-0 flex flex-col justify-between gap-2 overflow-y-auto rounded-3xl border border-[#DEC9B5] bg-white p-6 shadow-md backface-hidden rotate-y-180">
+                    <div className="flex items-start justify-between gap-2">
+                      <h3
+                        className={`font-display font-semibold text-[#3D2C23] ${
+                          item.title.length > 60 ? 'text-sm leading-snug' : 'text-lg'
+                        }`}
+                      >
                         {item.title}
                       </h3>
                       <span aria-hidden="true">🌸</span>
                     </div>
                     <p className="text-sm leading-relaxed text-[#5E4B41]">{item.message}</p>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#9F684D]">
+                    <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-[#9F684D]">
                       <RotateCw className="h-3 w-3" />
                       <span>Pressed Flower #{idx + 1} · Tap to flip back</span>
                     </span>
@@ -182,27 +190,35 @@ export function Page3Appreciation() {
                   className="relative h-full w-full preserve-3d"
                 >
                   <div className="absolute inset-0 flex flex-col items-center justify-center rounded-[36px] border border-[#E6DCD3] bg-gradient-to-b from-white to-[#F7F1EB] p-6 text-center shadow-[0_10px_24px_rgba(92,62,42,0.08)] transition-shadow group-hover:shadow-lg backface-hidden">
-                    <div className="mb-3 flex h-13 w-13 items-center justify-center rounded-full bg-[#EFE5DC] text-[#8E624C] animate-float-drift">
+                    <div className="mb-3 flex h-13 w-13 shrink-0 items-center justify-center rounded-full bg-[#EFE5DC] text-[#8E624C] animate-float-drift">
                       <Cloud className="h-6 w-6" />
                     </div>
-                    <h3 className="font-display text-lg font-semibold text-[#3D2C23]">
+                    <h3
+                      className={`font-display font-semibold text-[#3D2C23] ${
+                        item.title.length > 60 ? 'text-sm sm:text-base leading-snug' : 'text-lg'
+                      }`}
+                    >
                       {item.title}
                     </h3>
-                    <span className="mt-2 inline-flex items-center gap-1 text-xs font-medium text-[#9A715B]">
+                    <span className="mt-2 inline-flex shrink-0 items-center gap-1 text-xs font-medium text-[#9A715B]">
                       <RotateCw className="h-3 w-3" />
                       <span>Tap cloud to flip open ☁️✨</span>
                     </span>
                   </div>
 
-                  <div className="absolute inset-0 flex flex-col justify-between rounded-[36px] border border-[#DEC9B5] bg-gradient-to-b from-[#FFFDF9] to-[#FBF5EE] p-6 shadow-md backface-hidden rotate-y-180">
-                    <div className="flex items-center justify-between">
-                      <h3 className="font-display text-lg font-semibold text-[#3D2C23]">
+                  <div className="absolute inset-0 flex flex-col justify-between gap-2 overflow-y-auto rounded-[36px] border border-[#DEC9B5] bg-gradient-to-b from-[#FFFDF9] to-[#FBF5EE] p-6 shadow-md backface-hidden rotate-y-180">
+                    <div className="flex items-start justify-between gap-2">
+                      <h3
+                        className={`font-display font-semibold text-[#3D2C23] ${
+                          item.title.length > 60 ? 'text-sm leading-snug' : 'text-lg'
+                        }`}
+                      >
                         {item.title}
                       </h3>
                       <span aria-hidden="true">☁️💛</span>
                     </div>
                     <p className="text-sm leading-relaxed text-[#5E4B41]">{item.message}</p>
-                    <span className="inline-flex items-center gap-1 text-[11px] font-medium text-[#9F684D]">
+                    <span className="inline-flex shrink-0 items-center gap-1 text-[11px] font-medium text-[#9F684D]">
                       <RotateCw className="h-3 w-3" />
                       <span>Cloud Note · Tap to flip back</span>
                     </span>

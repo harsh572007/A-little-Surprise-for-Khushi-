@@ -163,7 +163,9 @@ export function Page8OpenWhen() {
 
             <div className="stationery-lined space-y-4 overflow-y-auto p-6 text-sm sm:text-base leading-relaxed text-[#422D30]">
               {selectedEnvelope.paragraphs.map((p, idx) => (
-                <p key={idx}>{p}</p>
+                <p key={idx} className="whitespace-pre-line">
+                  {p}
+                </p>
               ))}
               <p className="pt-2 font-display text-base font-semibold text-[#8C4E53]">
                 {selectedEnvelope.signOff}

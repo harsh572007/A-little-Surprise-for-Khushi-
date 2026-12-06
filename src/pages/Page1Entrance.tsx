@@ -224,7 +224,7 @@ export function Page1Entrance() {
           </button>
 
           <p className="mt-4 text-[11px] font-medium text-[#7F6795]">
-            made with way too much effort & affection — Harsh 💖
+            made with way too much effort &amp; affection — {BIRTHDAY_CONTENT.creatorName} 💖
           </p>
         </motion.div>
       </section>
@@ -263,16 +263,20 @@ export function Page1Entrance() {
           className="pointer-events-none absolute right-[16%] top-12 hidden h-4 w-4 text-rose-300 sm:block animate-soft-glow"
         />
         <svg
-          viewBox="0 0 520 132"
-          className="mt-4 w-full max-w-[440px] overflow-visible"
+          viewBox="0 0 540 132"
+          className="mt-4 w-full max-w-[460px] overflow-visible"
           aria-label={BIRTHDAY_CONTENT.entrance.archTitle}
         >
           <defs>
-            <path id="khushi-arch-path" d="M 38,122 A 222,120 0 0,1 482,122" />
+            <path id="khushi-arch-path" d="M 22,122 A 248,124 0 0,1 518,122" />
           </defs>
           <text
             fill="#4B3466"
-            className="font-display text-[30px] font-semibold tracking-wide sm:text-[32px]"
+            className={`font-display font-semibold tracking-wide ${
+              BIRTHDAY_CONTENT.entrance.archTitle.length > 30
+                ? 'text-[19px] sm:text-[21px]'
+                : 'text-[30px] sm:text-[32px]'
+            }`}
           >
             <textPath href="#khushi-arch-path" startOffset="50%" textAnchor="middle">
               {BIRTHDAY_CONTENT.entrance.archTitle}

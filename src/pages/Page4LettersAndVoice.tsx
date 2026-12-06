@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { motion } from 'motion/react';
-import { Award, Ribbon, Sparkles, Stamp } from 'lucide-react';
+import { Award, Gift, Lock, Ribbon, Sparkles, Stamp } from 'lucide-react';
 import { soundEffects } from '../audio/soundEffects';
 import { useCelebration } from '../components/shared/CelebrationCanvas';
 import { VoiceNoteCard } from '../components/shared/VoiceNoteCard';
@@ -101,14 +101,14 @@ export function Page4LettersAndVoice() {
         <div className="mb-1 flex items-center justify-center gap-2 text-lg">
           <span className="animate-float-slow inline-block">💌</span>
           <span className="animate-soft-glow inline-block">✨</span>
-          <span className="animate-float-bob inline-block">🎙️</span>
+          <span className="animate-float-bob inline-block">🌸</span>
         </div>
         <h1 className="font-display text-3xl font-semibold text-[#312546] sm:text-4xl">
           {BIRTHDAY_CONTENT.lettersAndVoice.heading}
         </h1>
         <p className="mx-auto mt-2 max-w-xl text-sm text-[#61527A]">
-          Untie the satin ribbon on your sealed envelope, browse the scrapbook notes, and listen to
-          your personal voice recordings.
+          Untie the satin ribbon on your sealed envelope, browse the scrapbook notes, and peek at a
+          quiet mystery kept right here for you.
         </p>
       </motion.div>
 
@@ -268,23 +268,52 @@ export function Page4LettersAndVoice() {
           </div>
         </div>
 
-        {/* Personal Voice-Note Cards */}
+        {/* Locked Mystery Corner (automatically unlocks voice notes once audio files are added) */}
         <div className="space-y-4 lg:col-span-7">
-          <div>
-            <h2 className="font-display text-xl font-semibold text-[#312546]">
-              🎧 Personal Voice Notes
-            </h2>
-            <p className="mt-1 text-xs text-[#64537D]">
-              Only one voice note plays at a time. Background music pauses softly and resumes from
-              its exact place once you finish listening.
-            </p>
-          </div>
+          {BIRTHDAY_CONTENT.lettersAndVoice.voiceNotes.some((vn) => vn.src.trim().length > 0) ? (
+            <>
+              <div>
+                <h2 className="font-display text-xl font-semibold text-[#312546]">
+                  🎧 Personal Voice Notes
+                </h2>
+                <p className="mt-1 text-xs text-[#64537D]">
+                  Only one message plays at a time. Background music pauses softly and resumes from
+                  its exact place once you finish listening.
+                </p>
+              </div>
 
-          <div className="space-y-3.5">
-            {BIRTHDAY_CONTENT.lettersAndVoice.voiceNotes.map((vn) => (
-              <VoiceNoteCard key={vn.id} item={vn} />
-            ))}
-          </div>
+              <div className="space-y-3.5">
+                {BIRTHDAY_CONTENT.lettersAndVoice.voiceNotes.map((vn) => (
+                  <VoiceNoteCard key={vn.id} item={vn} />
+                ))}
+              </div>
+            </>
+          ) : (
+            <div className="flex h-full min-h-[320px] flex-col items-center justify-center rounded-3xl border border-dashed border-[#D5C3E8] bg-gradient-to-br from-[#FAF6FF] via-[#FFF9FC] to-[#F3EAFA] p-7 text-center shadow-sm">
+              <div className="relative mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-white shadow-md ring-4 ring-[#EFE3FA]">
+                <Gift className="h-7 w-7 text-[#8663AD]" />
+                <span className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full bg-[#312546] text-amber-200 shadow-xs">
+                  <Lock className="h-3.5 w-3.5" />
+                </span>
+              </div>
+
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#EFE5FA] px-3 py-1 text-[11px] font-semibold text-[#6F4C98]">
+                <Sparkles className="h-3 w-3 text-amber-500" />
+                <span>Secret Vault · Locked For Now</span>
+              </span>
+
+              <h2 className="mt-3 font-display text-2xl font-semibold text-[#312546]">
+                More Surprises Coming Soon… ✨🎁
+              </h2>
+              <p className="mt-2 max-w-md text-sm leading-relaxed text-[#5E4D78]">
+                A few extra-special surprises are quietly being prepared behind this lock—no spoilers
+                just yet! When everything is ready, something unforgettable will unlock right here.
+              </p>
+              <p className="mt-4 text-xs font-semibold text-[#8A5A9E]">
+                Stay tuned, Khushi — Harsh isn’t done surprising you yet! 🤫💖
+              </p>
+            </div>
+          )}
         </div>
       </div>
 

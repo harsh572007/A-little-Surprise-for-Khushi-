@@ -55,10 +55,12 @@ export function Page9MoonAndWishes() {
 
   const readyToAdvance = isPageReadyToAdvance(9);
 
-  const LOCAL_WISHES_KEY = 'khushi_moon_wishes_v1';
+  const LOCAL_WISHES_KEY = 'khushi_moon_wishes_v2';
+  const LEGACY_WISHES_KEY = 'khushi_moon_wishes_v1';
 
   const loadLocalWishes = (): SkyWish[] => {
     try {
+      window.localStorage.removeItem(LEGACY_WISHES_KEY);
       const raw = window.localStorage.getItem(LOCAL_WISHES_KEY);
       if (!raw) return [];
       const parsed = JSON.parse(raw);

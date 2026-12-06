@@ -86,8 +86,8 @@ export const GENERATED_ARTWORK = {
 } as const;
 
 export const BIRTHDAY_CONTENT = {
-  recipientName: 'Khushi',
-  creatorName: 'Harsh',
+  recipientName: 'Khushiiiii',
+  creatorName: 'Harshhhhh',
 
   // Continuous Background Music (supports local '/media/audio/bgm.mp3' or external URL)
   backgroundMusic: {
@@ -99,10 +99,10 @@ export const BIRTHDAY_CONTENT = {
   // Page 1: Bouncing Gift Teaser + Ribboned Entrance Door
   entrance: {
     teaserEyebrow: 'For Someone Very Special ✨',
-    teaserTitle: 'A Little Surprise Wrapped Just for You, Khushi 🎁',
-    teaserSubtitle: 'From Harsh—tap the bouncing gift below to step up to your birthday doorway.',
-    teaserButton: 'Open Your Gift ✨',
-    archTitle: 'Happy Birthday, Khushi',
+    teaserTitle: 'A Little Surprise Wrapped Just for YOU, meriii bhnaaaa Khushiiii 🎁',
+    teaserSubtitle: 'From Harshhhhh—tap the bouncing gift below to step up to your birthday doorway.',
+    teaserButton: 'Openn Your Gifttt ✨',
+    archTitle: 'Happooooiiiesttt Birthdayyyyyy , KHUSHIIIIIII',
     subtitle: 'A quiet little world made just for you—drag the scissors across the ribbon to step inside.',
     soundPrompt: 'Tap to begin with birthday music & celebration chimes',
   },
@@ -147,16 +147,18 @@ export const BIRTHDAY_CONTENT = {
       {
         id: 'app-kindness',
         kind: 'flower-card',
-        title: 'The Gentle Way You Care',
+        title:
+          'It is not possible to state some reason and say you are special to me by giving few reasons but still im mentioning just very few of them',
         message:
-          'You notice the tiny details nobody else catches—how you check in, remember small things, and make people around you feel genuinely valued.',
+          'You notice the tiny details nobody else catches likr how you check on me, remember small things, and make me around you feel genuinely valued and loved.',
       },
       {
         id: 'app-smile',
         kind: 'cloud-note',
-        title: 'Your Contagious Smile',
+        title:
+          'The way you treat me, listen to my all tge bakwas and always stay with me in all the my ups And downs.',
         message:
-          'Even on a tired or ordinary day, one genuine smile or laugh from you effortlessly turns the whole mood brighter and warmer.',
+          'Even on a tired or ordinary day, one genuine SMILE or laugh from you effortlessly turns the whole mood brighter and warmer.',
       },
       {
         id: 'app-memory-1',
@@ -176,7 +178,7 @@ export const BIRTHDAY_CONTENT = {
         kind: 'flower-card',
         title: 'Your Quiet Grace & Strength',
         message:
-          'I genuinely admire the calm strength you carry—even when things get busy or overwhelming, you keep going with so much grace and heart.',
+          'I genuinely admire the calm strength you carry even when things get busy or overwhelming, you keep going with so much grace and heart.',
       },
       {
         id: 'app-memory-2',
@@ -196,7 +198,7 @@ export const BIRTHDAY_CONTENT = {
         kind: 'cloud-note',
         title: 'Effortless Comfort',
         message:
-          'Being able to talk, laugh, and share little everyday thoughts with you feels easy and comforting—never stop being unapologetically YOU.',
+          "Being able to talk everything which i can't even imagine myself to talk about with others, laugh, and share little everyday thoughts with you feels easy and comforting just never stop being unapologetically YOU.",
       },
     ] satisfies AppreciationItem[],
     feetTouchingGesture: {
@@ -211,16 +213,17 @@ export const BIRTHDAY_CONTENT = {
     },
   },
 
-  // Page 4: Letters & Voice Notes Sanctuary
+  // Page 4: Letters & Keepsakes Sanctuary
   lettersAndVoice: {
-    heading: 'Words & Voices Kept for You',
+    heading: 'Words & Letters Kept for You',
     mainLetter: {
       envelopeLabel: 'For Khushi — Open When Ready',
-      greeting: 'Dearest Khushi,',
+      greeting: 'Dearest Khushiiii bhnnn,',
       paragraphs: [
-        'Happiest Birthday to someone truly special! Wishing that this year turns out to be one of the happiest, calmest, and most unforgettable chapters of your life—and that everything your heart quietly hopes for finds its way to you.',
-        'Even if distance keeps us from celebrating right beside each other today, distance has never stopped genuine care. I wanted to put my time and heart into making something special just for you so you never doubt how much you matter.',
-        'Never let anyone’s negativity dim your light or make you second-guess your worth. Keep shining, keep smiling, take care of yourself, and know that Harsh is always in your corner cheering the loudest for your happiness.',
+        "Owiiiiiiiiii bccchhuuuuuuuuuuuu meliiiiii bhnaaaaaa finalllyyyyy tgeeeee waittt is oberrrrr and its yourrr Dayyy. Happiesttttttt Birthdayyyyyy to youuuuu Khushiiiiiiii. Mayyy bhgwaaanjiiii blessss youu with all the happiness and you get everything what you and dream of and desire for. You know you deserves the whole world and unending and unconditional love that's why just can't stop loving you as it never ends judt keep on increasing as time goes. Youuuu daaa besttttttt personnnnnnn and I'm so blesseddd to have in myy lifeeeeee nott only me whoever have you is soo blessseddd and loveeeee youuu soooii soooo soooooooo muchhhh some says some don't.",
+        "Aur sunn youuu aree my Favourite person in the whole world so never ever let the thought of not being lovedd you'll be alwyss loveddd byy meee no matter at what phase of life we are I'll always love, care, and respect of you. I promise you to protect your name in tge room ehere you are not there. Yeh distance bhii Kuchh ni bigaad paayega hmara is baar tere saath zirl nhi hu to kya huaa Virtually to hu hii aur distance bhi kitne hi rehgaa bde hon eke baad maii ise bhi nhi rehne dunga.",
+        "Aur hnnn bcchuuu sunnnn sunn ek baat aurr mujhee promiseee krr abhi ke abhii kii naa tu kl khushh khushhh rhegj more then ever pivhlii baar bhi tu sad aur upset hogyi thi bday waale dinn is baar na tu royegi aur na hii aona mood khraab hone degii aur agr aisa lge ku kuch hone waala hai jiise tera mood. Off ho to nujheee tbhiii Msggg ya call kriooo aur ya ksis dosttt wghrr se baatkrlioo bs mood off mt home dioo Bilkull bhii.",
+        "Sun bhyii neverr judge your yourself by some fucking idiot people's talk who tries to define your worth or to put you down your because sparks are enough and are so capable unki jlake raakh krne ke liye. Judt keep shining, keep stunning, take vare of yoursel, and keep in minf that I am alwzyss with you no matter what happen and to cheer loudest for even your smallest achievements. Once again Happy Birthday To you Khushiiii Ilysm 🤍🫂🧿🎀🫶🏻🙇🏻",
       ],
       signOff: 'With lots of respect and affection,\nHarsh',
     },
@@ -238,7 +241,7 @@ export const BIRTHDAY_CONTENT = {
         label: 'Little Note 02',
         title: 'A Tiny Birthday Toast',
         body: 'Here is to slow happy mornings, great music, good food, zero pointless drama, and a birthday full of reasons to grin.',
-        signature: '— Always cheering for you',
+        signature: '— Always cheering  for you',
         paperTone: 'blush',
       },
       {
@@ -344,7 +347,7 @@ export const BIRTHDAY_CONTENT = {
       'And honestly… just because being YOU is more than reason enough. 💖',
     ],
     secretObjects: [
-      { id: 'key', emoji: '🔑', label: 'Golden Key', clue: 'Hmm… a little golden key! But what is it meant to unlock? 👀' },
+      { id: 'key', emoji: '🔑', label: 'Golden Key', clue: 'ummm… a little golden key! But what is it meant to unlock? 👀' },
       { id: 'flower', emoji: '🌸', label: 'Sakura Blossom', clue: 'So pretty—just like a spring morning! Still, keep peeking around… 🌷' },
       { id: 'star', emoji: '⭐', label: 'Wishing Star', clue: 'A shiny star decoy! Close, look right next to the gifts… ✨' },
       { id: 'envelope', emoji: '💌', label: 'Tiny Envelope', clue: 'Aww, another love-note envelope—almost warm! Check the gift box! 💌' },
@@ -377,9 +380,9 @@ export const BIRTHDAY_CONTENT = {
       '“Wait—is that KHUSHI?! Hold on, untying my big ribbon right now!! 🎀✨”',
     ],
     revealGreeting:
-      'HAPPY BIRTHDAY, KHUSHI!! 🧸🎉 Harsh packed me inside this giant box just to jump out, cheer for you, and give you the fluffiest birthday hug today!',
+      'HAPPY BIRTHDAY, KHUSHIIIIIII !! 🧸🎉 Harsh packed me inside this giant box just to jump out, cheer for you, and give you the fluffiest birthday hug today!',
     speechLines: [
-      'Happy Birthday, Khushi!! 🎂💖 Look how awesome you are—even a giant plush bear had to jump out and celebrate you!',
+      'Happy Birthday, Khushiiiii!! 🎂💖 Look how awesome you are—even a giant plush bear had to jump out and celebrate you!',
       'Harsh told me a little secret: he wanted you to have a cozy, alive little buddy cheering for your happiness all day long! 🧸✨',
       'Boop my nose, tickle my tummy, or tap my paw anytime, Khushi—I am officially your birthday hype-bear! 🥳💛',
       'Wishing you slow warm mornings, zero unnecessary stress, and a million bright smiles this year, Khushi! 🌟',
@@ -403,7 +406,7 @@ export const BIRTHDAY_CONTENT = {
         id: 'hp-respect',
         emoji: '🙏',
         title: 'Unconditional Respect',
-        body: 'I promise to always value your boundaries, your dreams, your silence when you need space, and your voice whenever you speak.',
+        body: "I'll keep my ego (if i have) aside and will just lie down to your feet without a single thought",
       },
       {
         id: 'hp-cheerleader',
@@ -452,8 +455,8 @@ export const BIRTHDAY_CONTENT = {
         accentColor: '#C97A7E',
         messageTitle: 'Be Gentle With Yourself Today',
         paragraphs: [
-          'Hey Khushi. It is completely okay if today does not feel bright. You do not have to carry everything at once or pretend you are fine when you are tired.',
-          'Take a slow breath, drink some water, rest a bit, and remember that one rough chapter never erases how loved, strong, and valued you are.',
+          "Owiii bcchuu kyaa huaa? Feeling a bit low? No worries im here btw it's completely oky and fine if today does not feel bright. You do not have to carry everything at once or pretend you are fine when you are tired.",
+          'Just take a slow snd deeo breath, drink some water, rest a bit, and remember that one rough chapter never erases how loved, strong, and valued you are.\nIf you want to talk about that just come to me.',
         ],
         signOff: 'Always in your corner, Harsh',
       },
@@ -497,9 +500,9 @@ export const BIRTHDAY_CONTENT = {
         accentColor: '#D6789E',
         messageTitle: 'Mandatory Smile Reminder 😄',
         paragraphs: [
-          'Congratulations—this envelope contains zero serious advice and 100% reminder that life is too short not to laugh at silly moments. Go treat yourself to your favorite snack!',
+          'Just have a thought of eating icecreme, soya chaap with me or have thought of getting a pizza at jusr 30 rupees with EXTRA CHEESE or if non of them are working well then just watch tge vudeo ive recorded of you laughingly so hard.',
         ],
-        signOff: 'Keep smiling, Harsh',
+        signOff: 'Keep laughing , Harsh',
       },
     ] satisfies OpenWhenEnvelope[],
   },
@@ -573,6 +576,6 @@ export const BIRTHDAY_CONTENT = {
     },
     feedbackPrivacyNotice:
       'Your answers are sent privately to Harsh’s inbox so he knows how this birthday gift felt to you.',
-    closingCaption: 'Happy Birthday, Khushi — Always. 🌙💖',
+    closingCaption: 'Happy Birthday, Khushi — Always. TATA BYIEE BYIEE 🌙💖',
   },
 } as const;

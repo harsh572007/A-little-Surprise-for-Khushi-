@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'motion/react';
-import { CheckCircle2, DoorClosed, Info, Moon, RotateCcw, Send } from 'lucide-react';
+import { CheckCircle2, DoorClosed, Gift, Info, Lock, Moon, RotateCcw, Send, Sparkles } from 'lucide-react';
 import { soundEffects } from '../audio/soundEffects';
 import { useCelebration } from '../components/shared/CelebrationCanvas';
 import { KeepsakeVideoFrame } from '../components/shared/KeepsakeMediaFrame';
@@ -203,15 +203,39 @@ export function Page10Finale() {
         </div>
       </motion.div>
 
-      {/* Video & Closing Voice Note */}
+      {/* Finale Video & Spoiler-Free Surprise Vault */}
       <div className="grid gap-6 lg:grid-cols-12 lg:items-center">
         <div className="lg:col-span-7">
           <div className="mx-auto w-full max-w-[360px] aspect-[3/4]">
             <KeepsakeVideoFrame asset={BIRTHDAY_CONTENT.finale.finaleVideo} />
           </div>
         </div>
-        <div className="lg:col-span-5 text-[#2D223B]">
-          <VoiceNoteCard item={BIRTHDAY_CONTENT.finale.closingVoiceNote} />
+        <div className="lg:col-span-5">
+          {BIRTHDAY_CONTENT.finale.closingVoiceNote.src.trim().length > 0 ? (
+            <div className="text-[#2D223B]">
+              <VoiceNoteCard item={BIRTHDAY_CONTENT.finale.closingVoiceNote} />
+            </div>
+          ) : (
+            <div className="flex flex-col items-center justify-center rounded-3xl border border-amber-200/25 bg-[#1B1D3B]/92 p-6 sm:p-7 text-center text-white shadow-xl">
+              <div className="relative mb-3.5 flex h-14 w-14 items-center justify-center rounded-full bg-white/10 ring-2 ring-amber-200/35">
+                <Gift className="h-6 w-6 text-amber-200" />
+                <span className="absolute -bottom-1 -right-1 flex h-6 w-6 items-center justify-center rounded-full bg-amber-200 text-[#1B1D3B] shadow-xs">
+                  <Lock className="h-3 w-3" />
+                </span>
+              </div>
+              <span className="inline-flex items-center gap-1 rounded-full border border-amber-200/25 bg-white/10 px-3 py-0.5 text-[11px] font-semibold text-amber-200">
+                <Sparkles className="h-3 w-3" />
+                <span>Locked Keepsake</span>
+              </span>
+              <h3 className="mt-3 font-display text-xl font-semibold text-amber-50">
+                One More Quiet Surprise… 🤫✨
+              </h3>
+              <p className="mt-2 text-xs leading-relaxed text-indigo-100/85">
+                Something extra personal is still tucked safely behind this lock—no spoilers tonight!
+                Come back later to see what opens right beside this video. 🎁🌙
+              </p>
+            </div>
+          )}
         </div>
       </div>
 
@@ -348,6 +372,33 @@ export function Page10Finale() {
             </div>
           )}
         </form>
+      </div>
+
+      {/* Spoiler-Free Teaser Right Before the Closing Door */}
+      <div className="mx-auto max-w-2xl rounded-3xl border border-dashed border-amber-200/35 bg-gradient-to-br from-[#1C1E40]/95 via-[#261E49]/95 to-[#1A1A36]/95 p-7 text-center shadow-2xl">
+        <div className="relative mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-white/10 shadow-md ring-4 ring-amber-200/20">
+          <Gift className="h-7 w-7 text-amber-200" />
+          <span className="absolute -bottom-1 -right-1 flex h-7 w-7 items-center justify-center rounded-full bg-amber-200 text-[#1B1D3B] shadow-xs">
+            <Lock className="h-3.5 w-3.5" />
+          </span>
+        </div>
+
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-200/25 bg-white/10 px-3.5 py-1 text-[11px] font-semibold text-amber-200">
+          <Sparkles className="h-3 w-3" />
+          <span>Before These Doors Close · No Spoilers</span>
+        </span>
+
+        <h2 className="mt-3 font-display text-2xl font-semibold text-amber-50 sm:text-[26px]">
+          This Website Isn’t All — More Surprises Coming Soon… ✨🎁
+        </h2>
+        <p className="mx-auto mt-2.5 max-w-lg text-sm leading-relaxed text-indigo-100/90">
+          Even when this little world closes for tonight, the surprises aren’t over yet! Beyond this
+          website, a few more thoughtful things are quietly being prepared just for you—no spoilers
+          just yet.
+        </p>
+        <p className="mt-4 text-xs font-semibold text-amber-200/95">
+          Stay tuned, Khushi — Harsh still has more surprises waiting for you! 🤫🌙💖
+        </p>
       </div>
 
       {/* Dimensional Closing Door Ceremony Mirroring Chapter 1 */}
