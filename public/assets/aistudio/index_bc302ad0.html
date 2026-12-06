@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>A Little Gift for someone special.. Guess for whome 🤭 Haha For YOU Didiii 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="ambient" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="glow glow-3"></div>
+  </div>
+
+  <div class="doodles" aria-hidden="true">
+    <span class="doodle d1">♡</span><span class="doodle d2">✦</span>
+    <span class="doodle d3">✿</span><span class="doodle d4">☁</span>
+    <span class="doodle d5">★</span><span class="doodle d6">♡</span>
+    <span class="doodle d7">✧</span><span class="doodle d8">☼</span>
+    <span class="doodle d9">✿</span><span class="doodle d10">♫</span>
+  </div>
+
+  <div id="particles" aria-hidden="true"></div>
+  <div id="burstContainer" aria-hidden="true"></div>
+  <div id="celebrationContainer" aria-hidden="true"></div>
+
+  <!-- SCREEN 1 -->
+  <main id="welcomeScene" class="scene active">
+    <div class="top-note">
+      <span>pssst...</span><span class="tiny-heart">♡</span>
+    </div>
+
+    <section class="welcome-content">
+      <p class="eyebrow"> Yess! something special for you...</p>
+
+      <h1>
+        Hey
+        <span class="name">Muskan</span>
+        <span class="didi">Didiiiiiiiii!</span>
+      </h1>
+
+      <p class="intro">
+        I made something for YOU <br>
+        <span>just for you. 💌</span>
+      </p>
+
+      <button id="magicGift" class="magic-gift" aria-label="Open the little gift">
+        <div class="gift-glow"></div>
+        <div class="gift-box">
+          <div class="gift-lid"></div>
+          <div class="gift-body"></div>
+          <div class="ribbon vertical"></div>
+          <div class="ribbon horizontal"></div>
+          <div class="bow">
+            <span class="bow-left"></span>
+            <span class="bow-right"></span>
+            <span class="bow-center"></span>
+          </div>
+        </div>
+        <span class="gift-sparkle sparkle-1">✦</span>
+        <span class="gift-sparkle sparkle-2">✧</span>
+        <span class="gift-sparkle sparkle-3">✦</span>
+      </button>
+
+      <p class="gift-hint"><span>tap the tiny gift</span> 👀</p>
+
+      <div class="question-area">
+        <p class="question">
+          Sooo... Didi are you ready for your little surprise?
+          <span>👀✨</span>
+        </p>
+
+        <div class="buttons">
+          <button id="yesButton" class="choice yes">YESSS! 💖</button>
+          <button id="noButton" class="choice no">No 😭</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="signature">
+      made with way too much love —
+      <span>Harsh aka "Chotu Chai Wala" ♡</span>
+    </div>
+  </main>
+
+  <!-- SCREEN 2 -->
+  <main id="birthdayScene" class="birthday-scene">
+    <div class="birthday-background" aria-hidden="true">
+      <span class="birthday-doodle bd1">♡</span><span class="birthday-doodle bd2">✦</span>
+      <span class="birthday-doodle bd3">✿</span><span class="birthday-doodle bd4">★</span>
+      <span class="birthday-doodle bd5">♡</span><span class="birthday-doodle bd6">✧</span>
+      <span class="birthday-doodle bd7">🎀</span><span class="birthday-doodle bd8">✨</span>
+    </div>
+
+    <div class="birthday-content">
+      <div class="birthday-intro">
+        <p class="birthday-small">wait... there's more 👀</p>
+        <h2>
+          <span class="birthday-name">Muskan</span>
+          <span class="birthday-diii">Diiiiiiii!</span>
+        </h2>
+        <p class="birthday-title">HPPIEEE B'DAYYY! 🤩🎂</p>
+      </div>
+
+      <div class="wish-area">
+        <p class="wish-instruction" id="wishInstruction">
+          Didi first make a wish... ✨
+          <span>then tap the screen to blow the candles 🕯️</span>
+        </p>
+
+        <div id="cake" class="cake" aria-label="Birthday cake">
+          <div class="cake-glow"></div>
+
+          <div class="candles">
+            <button class="candle" data-candle="0" aria-label="Candle 1"><span class="flame"></span></button>
+            <button class="candle" data-candle="1" aria-label="Candle 2"><span class="flame"></span></button>
+            <button class="candle" data-candle="2" aria-label="Candle 3"><span class="flame"></span></button>
+            <button class="candle" data-candle="3" aria-label="Candle 4"><span class="flame"></span></button>
+            <button class="candle" data-candle="4" aria-label="Candle 5"><span class="flame"></span></button>
+            <button class="candle" data-candle="5" aria-label="Candle 6"><span class="flame"></span></button>
+          </div>
+
+          <div class="cake-top">
+            <div class="cream cream-1"></div><div class="cream cream-2"></div><div class="cream cream-3"></div>
+          </div>
+          <div class="cake-body">
+            <div class="cake-drip drip-1"></div><div class="cake-drip drip-2"></div>
+            <div class="cake-drip drip-3"></div><div class="cake-drip drip-4"></div>
+            <div class="cake-drip drip-5"></div>
+          </div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+
+        <div id="smokeContainer" aria-hidden="true"></div>
+      </div>
+
+      <div id="finalBirthday" class="final-birthday" aria-hidden="true">
+        <div class="final-sparkle final-sparkle-1">✦</div>
+        <div class="final-sparkle final-sparkle-2">✧</div>
+        <div class="final-sparkle final-sparkle-3">✦</div>
+
+        <p class="final-small">and just like that...</p>
+        <h3> Once again HAPPY BIRTHDAY <span> DIDII 💖</span></h3>
+        <p class="final-wish">May your year be filled with beautiful little moments. ✨</p>
+        <button id="enterGiftRoom" class="enter-gift-room"> look look.. there's something else... 🎁</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- SCREEN 3 -->
+  <main id="giftRoom" class="gift-room" aria-hidden="true">
+    <div class="gift-room-background" aria-hidden="true">
+      <span class="room-doodle room-doodle-1">♡</span><span class="room-doodle room-doodle-2">✦</span>
+      <span class="room-doodle room-doodle-3">✿</span><span class="room-doodle room-doodle-4">☁</span>
+      <span class="room-doodle room-doodle-5">🎀</span><span class="room-doodle room-doodle-6">✧</span>
+      <span class="room-doodle room-doodle-7">🌸</span><span class="room-doodle room-doodle-8">♡</span>
+      <span class="room-doodle extra-doodle-1">💖</span><span class="room-doodle extra-doodle-2">✨</span>
+      <span class="room-doodle extra-doodle-3">🌸</span><span class="room-doodle extra-doodle-4">🎀</span>
+      <span class="room-doodle extra-doodle-5">💫</span><span class="room-doodle extra-doodle-6">🦋</span>
+      <span class="room-doodle extra-doodle-7">♡</span><span class="room-doodle extra-doodle-8">⭐</span>
+      <span class="room-doodle extra-doodle-9">🌷</span><span class="room-doodle extra-doodle-10">💌</span>
+      <span class="room-doodle extra-doodle-11">☁️</span><span class="room-doodle extra-doodle-12">✦</span>
+    </div>
+
+    <div class="gift-room-content">
+      <div class="gift-room-heading">
+        <p class="room-eyebrow">okay... one last little thing 👀</p>
+        <h2>The Little <span>Gift Room 🎁</span></h2>
+        <p class="room-subtitle">Pick whichever one your heart tells you to open first.</p>
+      </div>
+
+      <div class="gift-grid">
+        <button class="room-gift gift-memory" data-gift="memory" aria-label="Open a little memory">
+          <span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">a little memory of YOU. Remember the little You? </span><span class="opened-stamp">opened ✓</span>
+        </button>
+
+        <button class="room-gift gift-reasons" data-gift="reasons" aria-label="Open a little collection of reasons">
+          <span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">tiny reasons why you da besteststst Didi everrrr</span><span class="opened-stamp">opened ✓</span>
+        </button>
+
+        <button class="room-gift gift-open-when" data-gift="openwhen" aria-label="Open an open when gift">
+          <span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">open when...👻</span><span class="opened-stamp">opened ✓</span>
+        </button>
+
+        <button class="room-gift gift-secret" data-gift="secret" aria-label="Open the secret gift">
+          <span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">secret room 👀</span><span class="opened-stamp">opened ✓</span>
+        </button>
+
+        <button class="room-gift gift-letter" data-gift="letter" aria-label="Open the handwritten letter">
+          <span class="center-glow"></span><span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">something for you 💌</span><span class="opened-stamp">opened ✓</span>
+        </button>
+
+        <button class="room-gift gift-hug" data-gift="hug" aria-label="Open your virtual hug">
+          <span class="gift-shadow"></span><span class="room-gift-box">
+            <span class="room-gift-lid"></span><span class="room-gift-body"></span>
+            <span class="room-ribbon vertical"></span><span class="room-ribbon horizontal"></span>
+            <span class="room-bow"><span></span><span></span><b></b></span>
+          </span>
+          <span class="gift-label">a virtual hug 🤗</span><span class="opened-stamp">opened ✓</span>
+        </button>
+      </div>
+    </div>
+
+      <div id="endingInvitation" class="ending-invitation">
+
+        <div class="ending-invitation-sparkle">✦</div>
+
+        <p class="ending-invitation-small">
+          okay... you've found everything 👀
+        </p>
+
+        <h3>
+          One last little thing.. Promise it's the final one 🙈 🌙
+        </h3>
+
+        <p>
+          Are you ready?
+        </p>
+
+        <button id="goToEnding" class="go-to-ending">
+          Here you go... ✨
+        </button>
+
+      </div>
+
+    
+    
+    <section id="giftViewer" class="gift-viewer" aria-hidden="true">
+      <button id="backToGifts" class="back-to-gifts">← back to gifts</button>
+
+      <div class="gift-viewer-card">
+        <div class="viewer-sparkle viewer-sparkle-1">✦</div>
+        <div class="viewer-sparkle viewer-sparkle-2">✧</div>
+        <p id="giftViewerEyebrow" class="viewer-eyebrow">a tiny something</p>
+        <h3 id="giftViewerTitle" class="viewer-title">A Little Surprise</h3>
+        <div id="giftViewerContent" class="viewer-content"></div>
+        <div id="letterPlaceholder" class="letter-placeholder"></div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- =====================================================
+     FINAL ENDING SCREEN 🌙💖
+===================================================== -->
+
+<section id="endingScene" class="ending-scene">
+
+  <div class="ending-sky">
+    <span class="ending-star star-1">✦</span>
+    <span class="ending-star star-2">✧</span>
+    <span class="ending-star star-3">✦</span>
+    <span class="ending-star star-4">·</span>
+    <span class="ending-star star-5">✧</span>
+    <span class="ending-cloud cloud-1">☁</span>
+    <span class="ending-cloud cloud-2">☁</span>
+  </div>
+
+  <div class="ending-glow"></div>
+
+  <div class="ending-content">
+
+    <p class="ending-eyebrow">
+      one last little thing... (that's pkkaa the last thing) 🌙
+    </p>
+
+    <div class="ending-moon">
+      🌙
+    </div>
+
+    <h2 class="ending-title">
+      Even from far away...
+    </h2>
+
+    <p class="ending-message">
+      Some people never really feel far away. 💖
+    </p>
+
+    <p class="ending-goodbye">
+      Until we meet again, Muskan Didi. ✨
+    </p>
+
+    <div class="ending-divider">✦ · ✦</div>
+
+    <p class="ending-final">
+      Goodbye for NOW...<br>
+      NOT goodbye forever. ♡
+    </p>
+
+    <p class="ending-signature">
+      — Harsh (Aapka Pyaara Bhai.. Haina hu na mai Pyaara? 😋🤭) ♡
+    </p>
+
+  </div>
+
+  <div id="endingBurstContainer" class="ending-burst-container"></div>
+
+</section>
+
+  <script src="script.js"></script>
+  
+</body>
+</html>

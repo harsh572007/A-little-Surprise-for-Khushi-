@@ -1,0 +1,6 @@
+{
+  "name": "Khushi — Interactive Birthday Experience",
+  "description": "A dreamy, multi-chapter interactive birthday journey crafted with affection, interactive ceremonies, voice notes, Starlight Quest, Moon reveal, and private wishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
